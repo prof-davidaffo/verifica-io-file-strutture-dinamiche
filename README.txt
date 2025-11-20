@@ -1,20 +1,13 @@
-# Verifica C++ — File I/O, Vector, List (Gestione voti studenti)
+# Verifica C++ — File I/O, Vector, List (Gestione libri biblioteca)
 
 ## File inclusi
-- `grades_template.cpp` — da completare; include test non bloccanti (OK/FAIL) e riepilogo
-- `grades_solution.cpp` — implementazione corretta; stessi test (tutti OK)
-- `grades.txt` — file di input di esempio
-- `README.txt` — istruzioni
+- `library_template.cpp` — da completare; test OK/FAIL già integrati
+- `library_solution.cpp` — tutto implementato, stessi test
+- `books.txt` — file di input
 
-## Esecuzione
-Compila ed esegui uno dei due file:
-
-### Studente (template)
-g++ grades_template.cpp -o verifica
+## Compilazione
+g++ library_template.cpp -o verifica
 ./verifica
 
-### Docente (soluzione)
-g++ grades_solution.cpp -o verifica_ok
+g++ library_solution.cpp -o verifica_ok
 ./verifica_ok
-
-I test eseguono sempre tutti e stampano esiti singoli + riepilogo finale.
